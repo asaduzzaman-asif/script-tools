@@ -1,0 +1,6 @@
+{
+  "name": "AI Reels Story Generator",
+  "description": "Category-based AI story, script, and scene-by-scene visual prompt generator for Facebook Reels, YouTube Shorts, and TikTok in Bengali, English, and Banglish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
